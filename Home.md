@@ -1,1 +1,1 @@
-Welcome to the SkriptUtils wiki!
+### Coming soon
